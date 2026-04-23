@@ -1,0 +1,4 @@
+# [environments.development]
+# store = "example-store.myshopify.com"
+# theme = "012345678901"
+# password = "shptka_abcdefghijklmnopqrstuvwxyz123456"

@@ -1,0 +1,17 @@
+{
+  "name": "shopify-stack",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n VITE,SHOPIFY -c cyan,green \"bun run dev:vite\" \"bun run dev:shopify\"",
+    "dev:vite": "vite build --watch --mode development",
+    "dev:shopify": "shopify theme dev --environment development",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "esbuild": "^0.28.0",
+    "sass": "^1.99.0",
+    "vite": "^8.0.9"
+  }
+}
